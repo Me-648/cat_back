@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+body {
+  text-align: center;
+  background-color: #2e2e2e;
+  color: #fff;
+}
+
+#cat {
+  width: 500px;
+  height: auto;
+  cursor: pointer;
+  user-select: none;
+}
+
+#score {
+  font-size: 24px;
+  margin: 10px;
+}
+
+#message {
+  font-size: 20px;
+  color: red;
+  margin-top: 10px;
+}
